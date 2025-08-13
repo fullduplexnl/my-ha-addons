@@ -1,0 +1,16 @@
+{
+  "name": "Apache CGI Server",
+  "version": "1.0.0",
+  "slug": "apache_cgi",
+  "description": "Eenvoudige Apache server met CGI scripts",
+  "startup": "services",
+  "boot": "auto",
+  "ports": {
+    "8080/tcp": 8080
+  },
+  "webui": "http://[HOST]:[PORT:8080]",
+  "arch": ["aarch64", "armv7", "amd64"],
+  "map": [],
+  "options": {},
+  "schema": {}
+}
